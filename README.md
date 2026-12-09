@@ -60,7 +60,6 @@ This project was developed to improve my practical skills in frontend web develo
 
 ## Internship Details
 
-- **Intern Name:** Jasina Fathima J
 - **Intern ID:** CIS262
 - **Project Name:** ShopEase – E-commerce Product Gallery
 - **Project Type:** Frontend Web Development

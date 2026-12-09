@@ -184,8 +184,6 @@ document.getElementById("checkoutBtn").addEventListener("click", function () {
     }
 
     window.location.href = "checkout.html";
-});
-
-// INITIALIZE
+});
 displayCart();
 

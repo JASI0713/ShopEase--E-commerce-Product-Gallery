@@ -8,7 +8,6 @@ function getCartProducts() {
         savedCart = [];
     }
 
-    // Remove IDs that do not exist in the product list
     return savedCart
         .map(id => products.find(product => String(product.id) === String(id)))
         .filter(Boolean)

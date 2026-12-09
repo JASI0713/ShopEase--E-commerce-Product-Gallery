@@ -67,5 +67,4 @@ This project was developed to improve my practical skills in frontend web develo
 - **Technologies:** HTML, CSS and JavaScript
 
 ## Live Website
-
-[Add your deployed website link here]
+https://jasi0713.github.io/ShopEase--E-commerce-Product-Gallery/

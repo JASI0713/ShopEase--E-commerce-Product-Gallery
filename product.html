@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products | ShopEase</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-box">S</div>
+            <h2>Shop <span>Ease.</span></h2>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="product.html" class="active">Products</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="my orders.html">My Orders</a>
+        </nav>
+
+        <a href="cart.html" class="cart-link">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </a>
+
+    </header>
+
+    <div class="top-search">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+        >
+
+        <button type="button" id="searchBtn">
+            Search
+        </button>
+
+    </div>
+
+    <section class="shop-hero">
+
+        <div class="shop-hero-content">
+
+            <p class="hero-small">WELCOME TO SHOPEASE</p>
+
+            <h1>
+                Upgrade Your <span>Style</span>
+            </h1>
+
+            <p>
+                Discover the latest trends and find your perfect style.
+                Shop your favourites at ShopEase.
+            </p>
+
+            <a href="#productsSection" class="hero-shop-btn">
+                Shop Now →
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="products-section" id="productsSection">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="subtitle">OUR COLLECTION</p>
+                <h2>Discover Products</h2>
+            </div>
+
+        </div>
+        <div>
+            <section class="categories" id="categories">
+                <h2>Shop by Category</h2>
+
+            <button class="category-btn active" data-category="All">
+                All
+            </button>
+
+            <button class="category-btn" data-category="Men">
+                Men
+            </button>
+
+            <button class="category-btn" data-category="Women">
+                Women
+            </button>
+
+            <button class="category-btn" data-category="Kids">
+                Kids
+            </button>
+
+            <button class="category-btn" data-category="Electronics">
+                Electronics
+            </button>
+
+            <button class="category-btn" data-category="Shoes">
+                Shoes
+            </button>
+
+            <button class="category-btn" data-category="Accessories">
+                Accessories
+            </button>
+
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+        </div>
+
+    </section>
+    <footer>
+
+        <h2>ShopEase.</h2>
+
+        <p>
+            Your style, your choice, your shopping destination.
+        </p>
+
+        <p>
+            © 2026 ShopEase. All rights reserved.
+        </p>
+
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
+

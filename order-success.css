@@ -1,0 +1,136 @@
+.success-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.success-container {
+    width: 90%;
+    max-width: 750px;
+    margin: 55px auto;
+    text-align: center;
+    flex: 1;
+}
+
+.success-icon {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 22px;
+    border-radius: 50%;
+    background: #e7f8ed;
+    color: #239653;
+    font-size: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.success-label {
+    color: #8067cc;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+}
+
+.success-container h1 {
+    color: #292442;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.success-description {
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.order-details {
+    background: white;
+    border: 1px solid #e8e3f3;
+    border-radius: 14px;
+    padding: 30px;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(36, 32, 57, 0.05);
+}
+
+.order-details h2 {
+    color: #292442;
+    margin-bottom: 22px;
+}
+
+.order-details > p {
+    margin-bottom: 15px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.order-details strong {
+    color: #292442;
+}
+
+.customer-details,
+.ordered-products {
+    border-top: 1px solid #eee9f5;
+    margin-top: 25px;
+    padding-top: 22px;
+}
+
+.customer-details h3,
+.ordered-products h3 {
+    color: #292442;
+    margin-bottom: 15px;
+}
+
+.customer-details p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.ordered-product {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0edf5;
+    color: #555;
+    line-height: 1.5;
+}
+
+.ordered-product:last-child {
+    border-bottom: none;
+}
+
+.continue-shopping {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: #8067cc;
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.continue-shopping:hover {
+    background: #6a51b3;
+}
+
+@media (max-width: 600px) {
+    .success-container {
+        margin: 35px auto;
+    }
+
+    .success-container h1 {
+        font-size: 27px;
+    }
+
+    .order-details {
+        padding: 20px;
+    }
+
+    .ordered-product {
+        flex-direction: column;
+        gap: 5px;
+    }
+}

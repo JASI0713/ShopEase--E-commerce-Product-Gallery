@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmed | ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="order-success.css">
+</head>
+<body class="success-page">
+
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-box">S</div>
+            <h2>Shop <span>Ease.</span></h2>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="my orders.html">My Orders</a>
+        </nav>
+
+        <a href="cart.html" class="cart-link">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </a>
+    </header>
+
+    <main class="success-container">
+        <div class="success-icon">✓</div>
+
+        <p class="success-label">ORDER CONFIRMATION</p>
+        <h1>Thank You for Your Order!</h1>
+
+        <p class="success-description">
+            Your order has been placed successfully.
+            We appreciate your shopping with ShopEase.
+        </p>
+
+        <div class="order-details">
+            <h2>Order Details</h2>
+
+            <p>Order ID: <strong id="orderId">-</strong></p>
+            <p>Order Date: <strong id="orderDate">-</strong></p>
+            <p>Payment Method: <strong id="paymentMethod">-</strong></p>
+            <p>Total Amount: <strong id="orderTotal">₹0</strong></p>
+
+            <div class="customer-details">
+                <h3>Delivery Information</h3>
+                <p id="customerName">-</p>
+                <p id="customerAddress">-</p>
+                <p id="customerPhone">-</p>
+            </div>
+
+            <div class="ordered-products">
+                <h3>Ordered Products</h3>
+                <div id="orderedProducts"></div>
+            </div>
+        </div>
+
+        <a href="product.html" class="continue-shopping">
+            Continue Shopping
+        </a>
+    </main>
+
+    <footer>
+        <p>Your style, your choice, your shopping destination.</p>
+        <p>© 2026 ShopEase. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="order-success.js"></script>
+</body>
+</html>

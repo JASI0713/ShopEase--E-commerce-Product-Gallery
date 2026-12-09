@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | ShopEase</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="checkout.css">
+</head>
+
+<body class="checkout-page">
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-box">S</div>
+            <h2>Shop <span>Ease.</span></h2>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="my orders.html">My Orders</a>
+        </nav>
+
+        <a href="cart.html" class="cart-link">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </a>
+
+    </header>
+    <section class="checkout-heading">
+        <p class="checkout-small-title">ALMOST THERE</p>
+        <h1>Complete Your Order</h1>
+        <p>Enter your details to complete your shopping.</p>
+    </section>
+    <main class="checkout-container">
+        <section class="checkout-form-section">
+
+            <form id="checkoutForm">
+
+                <div class="checkout-card">
+
+                    <h2>Customer Details</h2>
+
+                    <div class="form-group">
+                        <label for="customerName">Full Name</label>
+                        <input type="text" id="customerName"
+                            placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerEmail">Email Address</label>
+                        <input type="email" id="customerEmail"
+                            placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerPhone">Phone Number</label>
+                        <input type="tel" id="customerPhone"
+                            placeholder="Enter 10-digit phone number"
+                            pattern="[0-9]{10}" maxlength="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerAddress">Delivery Address</label>
+                        <textarea id="customerAddress"
+                            placeholder="Enter your full delivery address"
+                            rows="4" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerPincode">PIN Code</label>
+                        <input type="text" id="customerPincode"
+                            placeholder="Enter 6-digit PIN code"
+                            pattern="[0-9]{6}" maxlength="6" required>
+                    </div>
+
+                </div>
+                <div class="checkout-card payment-card">
+
+                    <h2>Payment Method</h2>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment"
+                            value="Cash on Delivery" checked>
+
+                        <span class="payment-icon">💵</span>
+
+                        <span>
+                            <strong>Cash on Delivery</strong>
+                            <small>Pay when your order arrives</small>
+                        </span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment"
+                            value="UPI (Demo)">
+
+                        <span class="payment-icon">📱</span>
+
+                        <span>
+                            <strong>UPI Payment</strong>
+                            <small>Demo option only - no real payment</small>
+                        </span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment"
+                            value="Debit/Credit Card (Demo)">
+
+                        <span class="payment-icon">💳</span>
+
+                        <span>
+                            <strong>Debit / Credit Card</strong>
+                            <small>Demo option only - no real payment</small>
+                        </span>
+                    </label>
+
+                </div>
+                <div class="upi-demo-section" id="upiDemoSection">
+
+                    <h2>📱 UPI Payment Demo</h2>
+
+                    <p>
+                        This is a sample UPI payment screen for the ShopEase project.
+                    </p>
+
+                    <div class="upi-demo-id">
+                        Sample UPI ID: demo-only@example.invalid
+                    </div>
+
+                    <div class="upi-demo-qr">
+                        DEMO QR
+                        <br>
+                        NOT SCANNABLE
+                    </div>
+
+                    <p class="upi-demo-warning">
+                        This is not a real UPI ID or payment QR.
+                        No money will be transferred.
+                    </p>
+
+                    <button type="button"
+                        class="simulate-payment-btn"
+                        id="simulatePaymentBtn">
+                        Simulate Payment
+                    </button>
+
+                    <p id="upiDemoMessage" aria-live="polite"></p>
+
+                </div>
+                <button type="submit" class="place-order-btn">
+                    Place Order
+                </button>
+
+                <p id="checkoutError" class="checkout-error"></p>
+
+            </form>
+
+        </section>
+        <aside class="checkout-summary">
+
+            <h2>Order Summary</h2>
+
+            <div id="checkoutProducts"></div>
+
+            <div class="checkout-summary-divider"></div>
+
+            <div class="checkout-summary-row">
+                <span>Subtotal</span>
+                <strong id="checkoutSubtotal">₹0</strong>
+            </div>
+
+            <div class="checkout-summary-row">
+                <span>Delivery</span>
+                <strong>Free</strong>
+            </div>
+
+            <div class="checkout-summary-divider"></div>
+
+            <div class="checkout-summary-row checkout-grand-total">
+                <span>Total</span>
+                <strong id="checkoutTotal">₹0</strong>
+            </div>
+
+            <a href="cart.html" class="back-to-cart">
+                ← Back to Cart
+            </a>
+
+        </aside>
+
+    </main>
+    <footer class="footer">
+        <p>© 2026 ShopEase. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="checkout.js"></script>
+
+</body>
+</html>
+
